@@ -1,0 +1,91 @@
+
+:root{
+   --primary : #4CAF4F ;
+}
+@font-face {
+   font-family: Inter;
+   src: url("./fonts/Inter-VariableFont_opsz\,wght.ttf");
+}
+.bg-green{
+   background-color: var(--primary);
+   color: white;
+}
+.bg-green2{
+   background-color: var(--primary);
+   color: white;
+   font-size: 15px;
+   border-radius: 1px;
+}
+
+.bg-custom{
+   background-color:#FFFFFF !important ;
+}
+.p-custom{
+   padding-left: 130px !important;
+}
+.lightgreen-custom{
+   background-color: #F5F7FA;
+   height: Hug (416.94561767578125px) !important;
+   width: 100% !important;
+   gap: 72.39px !important;
+}
+.gap-custom{
+   gap: 16.71px !important;
+   font-size: 16px !important;
+}
+.bg-gray{
+   color: #717171 !important;
+   font-size: 17.14px !important;
+   line-height: 16.71px !important;
+   font-weight: 400 !important;
+   font-family: Inter !important;
+   line-height: 42.9px !important;
+}
+#gap{
+   gap: 12.27px !important;
+}
+.line-gap h1{
+   color: #4D4D4D !important;
+   font-weight: 600 !important;
+   font-family: Inter !important;
+   font-size: 64.55px !important;
+   line-height: 59.9px !important;
+   color: #4D4D4D !important;
+   width: 657.317626953125px !important;
+}
+.span1{
+   color: var(--primary);
+   font-weight: 600 !important;
+   font-family: Inter !important;
+   font-size: 64.55px !important;
+   line-height: 52.9px !important;
+}
+.wh-custom{
+    width: 500.16px !important;
+   height:383.3px !important ;
+}
+.whi-custom{
+   width:350.16px !important ;
+   height:383.3px !important ;
+   padding-bottom: 50px !important;
+}
+.h2-custom{
+   color:#4D4D4D !important ;
+   font-family: Inter !important;
+   font-weight: 600 !important;
+   font-size: 35.06px !important;
+   line-height: 30.63px !important;
+
+}
+.para-custom{
+      color:#4D4D4D !important ;
+   font-family: Inter !important;
+   font-weight: 400 !important;
+   font-size: 15.14px !important;
+   line-height: 16.71px !important;
+}
+.pl-custom{
+   padding-left: 80px;
+   column-gap: 50px;
+}
+
