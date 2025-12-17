@@ -69,23 +69,10 @@
    height:383.3px !important ;
    padding-bottom: 50px !important;
 }
-.h2-custom{
-   color:#4D4D4D !important ;
-   font-family: Inter !important;
-   font-weight: 600 !important;
-   font-size: 35.06px !important;
-   line-height: 30.63px !important;
-
+.color{
+   color: #717171 !important;
 }
-.para-custom{
-      color:#4D4D4D !important ;
-   font-family: Inter !important;
-   font-weight: 400 !important;
-   font-size: 15.14px !important;
-   line-height: 16.71px !important;
-}
-.pl-custom{
-   padding-left: 80px;
-   column-gap: 50px;
+.family{
+   font-family:Inter !important ;
 }
 
