@@ -76,3 +76,11 @@
    font-family:Inter !important ;
 }
 
+.shadow{
+   box-shadow: #ABBED133 !important;
+}
+.custom{
+   font-family: Inter !important;
+   font-weight: 700 !important;
+   color: #4D4D4D !important;
+}
