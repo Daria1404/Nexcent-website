@@ -48,16 +48,17 @@
    color: #4D4D4D !important;
    font-weight: 600 !important;
    font-family: Inter !important;
-   font-size: 64.55px !important;
+   /* font-size: 64.55px !important; */
+   font-size: 53px !important;
    line-height: 59.9px !important;
    color: #4D4D4D !important;
-   width: 657.317626953125px !important;
+   /* width: 657.317626953125px !important; */
 }
 .span1{
    color: var(--primary);
    font-weight: 600 !important;
    font-family: Inter !important;
-   font-size: 64.55px !important;
+   font-size: 53px !important;
    line-height: 52.9px !important;
 }
 .wh-custom{
@@ -68,6 +69,11 @@
    width:350.16px !important ;
    height:383.3px !important ;
    padding-bottom: 50px !important;
+}
+.widthcustom{
+   width:450.16px !important ;
+   height:420.3px !important ;
+   /* padding-bottom: 50px !important; */
 }
 .color{
    color: #717171 !important;
@@ -83,4 +89,73 @@
    font-family: Inter !important;
    font-weight: 700 !important;
    color: #4D4D4D !important;
+}
+.img-custom{
+   width: 30% !important;
+}
+.h1custom{
+   font-family: Inter !important;
+   font-weight: 600 !important;
+  
+
+}
+.txtcolor{
+   color: var(--primary) !important;
+}
+.foot-gray{
+   background-color: #263238 !important;
+}
+.txt-color{
+   color:#F5F7FA !important;
+   
+}
+.grayish-color{
+   /* color:#7c7b7b !important; */
+     color:#F5F7FA !important;
+     font-weight: 100 !important;
+     font-family: Inter !important;
+}
+.icons{
+   border-radius: 50% !important;
+   padding: 3px !important;
+   padding-left: 4px !important;
+   padding-right: 4px !important;
+   background-color: #4a4a4b !important ;
+}
+.input{
+   background-color: #494949 !important ;
+  color:#FFFFFF !important;
+   width: 120% !important;
+   border: none !important;
+   outline: none !important;
+   padding: 6px !important;
+   border-radius: 7px !important ;
+}
+.paperplane{
+   position: relative !important;
+   left: 210px !important;
+   bottom: 30px !important;
+}
+.greencustom{
+   background-color: #F5F7FA !important;
+}
+.font-custom{
+   font-family: Inter !important;
+   font-size: 60.55px !important ;
+   line-height: 52.9px !important;
+   font-weight: 600 !important;
+   margin-bottom: 12px !important;
+}
+.fontcustom{
+      font-family: Inter !important;
+   font-size: 57.55px !important ;
+   line-height: 52.9px !important;
+   font-weight: 600 !important;  
+}
+.f-color{
+   color: #4D4D4D !important;
+}
+.color-body{
+   color: #717171 !important;
+   font-weight: 400 !important;
 }
