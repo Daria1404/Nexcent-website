@@ -10,18 +10,25 @@
    background-color: var(--primary);
    color: white;
 }
+.bg-green:hover{
+   background-color: var(--primary);
+   color: white;
+}
 .bg-green2{
    background-color: var(--primary);
    color: white;
    font-size: 15px;
    border-radius: 1px;
 }
-
+.bg-green2:hover{
+   background-color: var(--primary);
+   color: white;
+}
 .bg-custom{
    background-color:#FFFFFF !important ;
 }
 .p-custom{
-   padding-left: 130px !important;
+   padding-left: 30px !important;
 }
 .lightgreen-custom{
    background-color: #F5F7FA;
@@ -35,7 +42,7 @@
 }
 .bg-gray{
    color: #717171 !important;
-   font-size: 17.14px !important;
+   font-size: 12.14px !important;
    line-height: 16.71px !important;
    font-weight: 400 !important;
    font-family: Inter !important;
@@ -48,21 +55,19 @@
    color: #4D4D4D !important;
    font-weight: 600 !important;
    font-family: Inter !important;
-   /* font-size: 64.55px !important; */
-   font-size: 53px !important;
+   font-size: 48px !important;
    line-height: 59.9px !important;
    color: #4D4D4D !important;
-   /* width: 657.317626953125px !important; */
 }
 .span1{
    color: var(--primary);
    font-weight: 600 !important;
    font-family: Inter !important;
-   font-size: 53px !important;
+   font-size: 40px !important;
    line-height: 52.9px !important;
 }
 .wh-custom{
-    width: 500.16px !important;
+    width: 451.16px !important;
    height:383.3px !important ;
 }
 .whi-custom{
@@ -73,7 +78,6 @@
 .widthcustom{
    width:450.16px !important ;
    height:420.3px !important ;
-   /* padding-bottom: 50px !important; */
 }
 .color{
    color: #717171 !important;
@@ -81,9 +85,8 @@
 .family{
    font-family:Inter !important ;
 }
-
 .shadow{
-   box-shadow: #ABBED133 !important;
+   box-shadow: 0px 1.39px 2.78px 0.5px #ABBED133 !important;
 }
 .custom{
    font-family: Inter !important;
@@ -96,8 +99,6 @@
 .h1custom{
    font-family: Inter !important;
    font-weight: 600 !important;
-  
-
 }
 .txtcolor{
    color: var(--primary) !important;
@@ -110,7 +111,6 @@
    
 }
 .grayish-color{
-   /* color:#7c7b7b !important; */
      color:#F5F7FA !important;
      font-weight: 100 !important;
      font-family: Inter !important;
@@ -133,7 +133,7 @@
 }
 .paperplane{
    position: relative !important;
-   left: 210px !important;
+   left: 230px !important;
    bottom: 30px !important;
 }
 .greencustom{
@@ -141,15 +141,15 @@
 }
 .font-custom{
    font-family: Inter !important;
-   font-size: 60.55px !important ;
+   font-size: 44.55px !important ;
    line-height: 52.9px !important;
    font-weight: 600 !important;
    margin-bottom: 12px !important;
 }
 .fontcustom{
       font-family: Inter !important;
-   font-size: 57.55px !important ;
-   line-height: 52.9px !important;
+   font-size: 44.55px !important ;
+  line-height: 52.9px !important;
    font-weight: 600 !important;  
 }
 .f-color{
@@ -158,4 +158,7 @@
 .color-body{
    color: #717171 !important;
    font-weight: 400 !important;
+}
+.custom-width{
+   width: 90% !important;
 }
